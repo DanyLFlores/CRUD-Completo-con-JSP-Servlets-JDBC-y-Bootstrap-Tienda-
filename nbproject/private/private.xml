@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/danil/OneDrive/Documentos/NetBeansProjects/Tienda_Web/src/java/modelo/Producto.java</file>
+            <file>file:/C:/Users/danil/OneDrive/Documentos/NetBeansProjects/Tienda_Web/src/java/modelo/TipoProducto.java</file>
+            <file>file:/C:/Users/danil/OneDrive/Documentos/NetBeansProjects/Tienda_Web/src/java/conexion/Conexion.java</file>
+            <file>file:/C:/Users/danil/OneDrive/Documentos/NetBeansProjects/Tienda_Web/src/java/dao/ProductoDAO.java</file>
+            <file>file:/C:/Users/danil/OneDrive/Documentos/NetBeansProjects/Tienda_Web/src/java/controlador/ProductoServlet.java</file>
+            <file>file:/C:/Users/danil/OneDrive/Documentos/NetBeansProjects/Tienda_Web/web/WEB-INF/web.xml</file>
+            <file>file:/C:/Users/danil/OneDrive/Documentos/NetBeansProjects/Tienda_Web/web/productos.jsp</file>
+            <file>file:/C:/Users/danil/OneDrive/Documentos/NetBeansProjects/Tienda_Web/web/error.jsp</file>
+            <file>file:/C:/Users/danil/OneDrive/Documentos/NetBeansProjects/Tienda_Web/src/java/dao/TipoProductoDAO.java</file>
+            <file>file:/C:/Users/danil/OneDrive/Documentos/NetBeansProjects/Tienda_Web/src/java/controlador/AgregarProductoServlet.java</file>
+            <file>file:/C:/Users/danil/OneDrive/Documentos/NetBeansProjects/Tienda_Web/web/agregarProducto.jsp</file>
+            <file>file:/C:/Users/danil/OneDrive/Documentos/NetBeansProjects/Tienda_Web/web/categorias.jsp</file>
+            <file>file:/C:/Users/danil/OneDrive/Documentos/NetBeansProjects/Tienda_Web/src/java/controlador/CategoriaServlet.java</file>
+        </group>
+    </open-files>
+</project-private>
